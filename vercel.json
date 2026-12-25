@@ -1,9 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
-    "frontend": {
-      "root": "frontend/"
-    },
+   "frontend": {
+  "root": "frontend/",
+  "framework": "vite"
+},
     "backend": {
       "root": "frontend/my_cosmos/backend/",
       "framework": "fastapi",
