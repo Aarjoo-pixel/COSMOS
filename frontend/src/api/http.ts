@@ -1,6 +1,6 @@
 import type { DataSource } from "./dataSource";
 
-const BASE = import.meta.env.VITE_API_URL ?? "http://localhost:8020";
+const BASE = import.meta.env.VITE_API_URL ?? (import.meta.env.PROD ? "/api" : "http://localhost:8020");
 
 /** GET a JSON answer from the API, or throw a clear error. */
 export async function apiGet<T>(path: string): Promise<T> {

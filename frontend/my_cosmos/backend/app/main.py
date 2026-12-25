@@ -13,14 +13,13 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-app.include_router(papers_api.router)
-app.include_router(search.router)
-app.include_router(recommend.router)
-app.include_router(graph.router)
-app.include_router(trends.router)
-app.include_router(opportunities.router)
-app.include_router(assistant.router)
-
+app.include_router(papers_api.router, prefix="/api")
+app.include_router(search.router, prefix="/api")
+app.include_router(recommend.router, prefix="/api")
+app.include_router(graph.router, prefix="/api")
+app.include_router(trends.router, prefix="/api")
+app.include_router(opportunities.router, prefix="/api")
+app.include_router(assistant.router, prefix="/api")
 
 @app.get("/health")
 def health():
